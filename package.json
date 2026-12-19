@@ -1,0 +1,7 @@
+{
+  "name": "lettera-adele",
+  "version": "1.0.0",
+  "description": "Lettera d'amore per Adele con notifica email su Sì",
+  "private": true,
+  "license": "MIT"
+}
